@@ -20,15 +20,13 @@ For further information, see the [official ImageJ documentation](https://imagej.
 
 ### Download dataset
 
-For this example, the following files will be used:
+For this example, the following files will be used. These can be downloaded from the links below.
 
-- [Drosophila brain fluorescence microscopy dataset](https://imperiallondon-my.sharepoint.com/:f:/r/personal/ntw16_ic_ac_uk/Documents/_Public/mtFRC/Dataset?csf=1&web=1&e=pPyNoE)
-  - High-resolution, 2-photon images of a Drosophila brain expressing GFP pan-neuronally (nSyb>GFP).
+1) [Drosophila brain dataset](https://www.dropbox.com/s/lh8zovroys3k3y4/Dataset.zip?dl=0)
+  - High-resolution, 2-photon fluoresscence microscopy images of a Drosophila brain expressing GFP pan-neuronally (nSyb>GFP).
 
-- [ROI set](https://imperiallondon-my.sharepoint.com/:u:/r/personal/ntw16_ic_ac_uk/Documents/_Public/mtFRC/RoiSet.zip?csf=1&web=1&e=04c7Hg)
+2) [ROI set](https://www.dropbox.com/s/iiqix9hrqztwmy9/RoiSet.zip?dl=0)
   - These will be used to analyse resolution in the central brain region.
-
-The files can be downloaded at the links above.
 
 ### Load data
 
