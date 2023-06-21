@@ -42,13 +42,13 @@ Browse to 'RoiSet.zip' and select 'Open'.
 
 Both the image stack and ROIs should now be loaded, so that clicking on an ROI in the ROI manager will display it on the corresponding image.
 
-![Dataset loaded in ImageJ](tutorial_img_1.png)
+<img width="566" alt="tutorial_img_1" src="https://github.com/virtual-memory/mtFRC/assets/137311605/1e10e2c4-291a-486b-a903-0217678c9264">
 
 ### Run analysis
 
 If the mtFRC plugin was installed properly, it should appear as a menu item in the 'Plugins' menu.
 
-![Dataset loaded in ImageJ](tutorial_img_2.png)
+<img width="696" alt="tutorial_img_2" src="https://github.com/virtual-memory/mtFRC/assets/137311605/4e23343b-b680-4152-a50e-a21ee9b31e54">
 
 Selecting this menu item should show the 'Run mtFRC' dialog box.
 
@@ -64,8 +64,8 @@ The plugin can provide 3 different types of output:
 
 Check the checkboxes for the types of output that you want.
 
-![Dataset loaded in ImageJ](tutorial_img_3.png)
+<img width="412" alt="tutorial_img_3" src="https://github.com/virtual-memory/mtFRC/assets/137311605/68a25ab5-8ea2-4da9-bf8a-78b9b710d928">
 
 When ready, select 'Ok'. The progress bar in the main ImageJ window is updated. Once processing is finished, the outputs are displayed.
 
-![Dataset loaded in ImageJ](tutorial_img_4.png)
+<img width="1359" alt="tutorial_img_4" src="https://github.com/virtual-memory/mtFRC/assets/137311605/5376adcb-cc42-4f70-b075-2881a28bdb30">
