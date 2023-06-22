@@ -70,4 +70,4 @@ Check the checkboxes for the types of output that you want.
 
 When ready, select 'Ok'. The progress bar in the main ImageJ window is updated. Once processing is finished, the outputs are displayed.
 
-<img width="1359" alt="tutorial_img_4" src="https://github.com/virtual-memory/mtFRC/assets/137311605/5376adcb-cc42-4f70-b075-2881a28bdb30">
+<img width="1360" alt="tutorial_img_4" src="https://github.com/virtual-memory/mtFRC/assets/137311605/a34fc342-30ef-4799-828d-fe77671508c4">
