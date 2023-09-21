@@ -10,7 +10,7 @@ mtFRC is a tool to quantify resolution as a function of depth in features of 3D 
 
 Installation follows the standard process for ImageJ plugins.
 
-First, download the plugin .jar file from [here](https://github.com/virtual-memory/mtFRC/releases/download/v0.1.0/MT_FRC-0.1.0.jar).
+First, download the plugin .jar file from [here](https://github.com/virtual-memory/mtFRC/releases/download/v0.2.0/MT_FRC-0.2.0.jar).
 
 Then, simply copy the .jar file into ImageJ's <code>plugins</code> folder. When ImageJ is restarted, the plugin should be available.
 
@@ -46,7 +46,7 @@ Both the image stack and ROIs should now be loaded, so that clicking on an ROI i
 
 <img width="566" alt="tutorial_img_1" src="https://github.com/virtual-memory/mtFRC/assets/137311605/1e10e2c4-291a-486b-a903-0217678c9264">
 
-### Run analysis
+### Configure analysis
 
 If the mtFRC plugin was installed properly, it should appear as a menu item in the 'Plugins' menu.
 
@@ -54,20 +54,60 @@ If the mtFRC plugin was installed properly, it should appear as a menu item in t
 
 Selecting this menu item should show the 'Run mtFRC' dialog box.
 
+<img width="762" alt="tutorial_img_3" src="https://github.com/virtual-memory/mtFRC/assets/137311605/ebffd70b-517b-4ce0-9627-1ab8b1d80546">
+
+The plugin provides the following options:
+
+- Analysis Area
+
+The default setting is to use ROIs. However, if you wish to run analysis on the entire image for every image in the stack, select 'Whole Image'. This can be useful, for example, to quickly generate colormaps without needing to first segment images.
+
+- Pixel Size
+
 Here, Pixel Size has been automatically detected from the image metadata and does not need to be set. If it is not detected, it can be set manually.
 
-The Step Size for the dataset is 10 μm, so enter '10' in the Step Size box.
+- Z Step Size
+
+The Step Size for the dataset is 10 μm, so enter '10' in the Step Size box. Z-values are shown in the results table and plot, but otherwise do not affect mtFRC values.
+
+- Tile Size
+
+The default of 128 is recommended. Note that the tile size here is specified relative to the original image. Since the plugin implements 'single image FRC', it internally generates sub-images for analysis with half the dimensions of the original image. This means that the actual tile size used on sub-images will also have half these dimensions (e.g., a tile size of 128x128 on the original image is equivalent to a size of 64x64 on a sub-image).
+
+- Outputs:
 
 The plugin can provide 3 different types of output:
 
-1. Results table (Always shown)
-2. Results plot (Optional)
-3. Colormaps (Optional)
+  1. Results table (Always shown)
+  2. Results plot (Optional)
+  3. Colormaps (Optional)
 
 Check the checkboxes for the types of output that you want.
 
-<img width="412" alt="tutorial_img_3" src="https://github.com/virtual-memory/mtFRC/assets/137311605/68a25ab5-8ea2-4da9-bf8a-78b9b710d928">
+Colormaps are normalised across a set range of values, which can be changed in the corresponding input boxes here.
+
+### Run analysis
 
 When ready, select 'Ok'. The progress bar in the main ImageJ window is updated. Once processing is finished, the outputs are displayed.
 
-<img width="1360" alt="tutorial_img_4" src="https://github.com/virtual-memory/mtFRC/assets/137311605/a34fc342-30ef-4799-828d-fe77671508c4">
+<img width="783" alt="tutorial_img_4_sm" src="https://github.com/virtual-memory/mtFRC/assets/137311605/fbfbcb5d-650a-4e2f-a798-742f0fe6a7d4">
+
+## FAQs
+
+### How good should my resolution be?
+
+The actual resolution of an image is determined by many factors including both the microscope hardware and nature of the sample itself. However, the theoretical 'best' resolution can be estimated using Abbe's diffraction formula:
+
+> d = λ / (2NA)
+
+Where λ is the wavelength of light and NA is the numerical aperture of the lens.
+
+For example, for this 2-photon dataset, d = 920/(2×0.7) = 657 nm.
+
+Comparing actual results to the theoretical best can provide an indication of how much image quality can be improved through optimisation.
+
+### How can I change the lookup table (LUT) for the colormaps?
+
+Colormaps are just grayscale images, so the LUT can be changed according to your preference in the usual way in ImageJ. To select a different LUT, go to:
+
+> Image > Lookup Tables > (Name of LUT)
