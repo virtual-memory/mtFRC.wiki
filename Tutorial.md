@@ -28,7 +28,7 @@ For this example, the following files will be used. These can be downloaded from
 2) [ROI set](https://www.dropbox.com/s/iiqix9hrqztwmy9/RoiSet.zip?dl=0)
   - These will be used to analyse resolution in the central brain region.
 
-Confocal datasets are also available using 3 different power settings: [Low](https://www.dropbox.com/scl/fi/ov6tiuz8u424g8et4vtpu/cf-lo.zip?rlkey=o2tofr7ax4kzsffjptg9mhd9g&dl=0); [Mid](); [High]().
+Confocal datasets are also available using 3 different power settings: [Low](https://www.dropbox.com/scl/fi/ov6tiuz8u424g8et4vtpu/cf-lo.zip?rlkey=o2tofr7ax4kzsffjptg9mhd9g&dl=0); [Mid](https://www.dropbox.com/scl/fi/gwqq0dmgzp3msw10d0w01/cf-mid.zip?rlkey=cfy40z0ofiwm589mp1unzcvyz&dl=0); [High](https://www.dropbox.com/scl/fi/ryf5twqsvw3d2socu00ii/cf-hi.zip?rlkey=3ryvx51gpn6v03gv26xto7q1z&dl=0).
 
 ### Load data
 
