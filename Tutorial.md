@@ -56,9 +56,19 @@ If the mtFRC plugin was installed properly, it should appear as a menu item in t
 
 Selecting this menu item should show the 'Run mtFRC' dialog box.
 
-<img width="762" alt="tutorial_img_3" src="https://github.com/virtual-memory/mtFRC/assets/137311605/ebffd70b-517b-4ce0-9627-1ab8b1d80546">
+<img width="762" alt="tutorial_img_3" src="https://github.com/virtual-memory/mtFRC/assets/137311605/6b2f7ca4-1e54-4511-9184-c6b014be0cc2">
 
 The plugin provides the following options:
+
+- Analysis Type
+
+FRC requires two independent images of the object. It is possible to obtain these images by simply splitting a single oversampled image into sub-images. The plugin does this automatically when 'Single Image' is selected here. See the FAQ below for sampling requirements.
+
+Alternatively, two separate image stacks can be used for 'Two Image' analysis. This reduces the sampling requirement. To use this option, the two stacks must be two channels of a hyperstack. If the stacks are not already in this format, load them into ImageJ, then select:
+
+  Image > Color > Merge Channels...
+
+Select the two stacks to be used, then run mtFRC with the 'Two Image' option.
 
 - Analysis Area
 
@@ -74,7 +84,7 @@ The Step Size for the dataset is 10 μm, so enter '10' in the Step Size box. Z-v
 
 - Tile Size
 
-The default of 128 is recommended. Note that the tile size here is specified relative to the original image. Since the plugin implements 'single image FRC', it internally generates sub-images for analysis with half the dimensions of the original image. This means that the actual tile size used on sub-images will also have half these dimensions (e.g., a tile size of 128x128 on the original image is equivalent to a size of 64x64 on a sub-image).
+The default of 64 is recommended. If using Single Image analysis, note that the tile size here is specified relative to sub-images: this means that the tile size relative to the original image will be twice these dimensions (e.g., a tile size of 64x64 on a sub-image will be 128x128 on the original image).
 
 - Outputs:
 
@@ -92,7 +102,9 @@ Colormaps are normalised across a set range of values, which can be changed in t
 
 When ready, select 'Ok'. The progress bar in the main ImageJ window is updated. Once processing is finished, the outputs are displayed.
 
-<img width="783" alt="tutorial_img_4_sm" src="https://github.com/virtual-memory/mtFRC/assets/137311605/fbfbcb5d-650a-4e2f-a798-742f0fe6a7d4">
+<img width="779" alt="tutorial_img_4_sm" src="https://github.com/virtual-memory/mtFRC/assets/137311605/60adda9e-e57f-461c-8a22-ad7ed78ea376">
+
+When interpreting results, note the '% unresolved' column in the table. If many tiles are unresolved (e.g., > 5%), the result is unlikely to be useful.
 
 ## FAQs
 
@@ -108,8 +120,28 @@ For example, for this 2-photon dataset, d = 920/(2×0.7) = 657 nm.
 
 Comparing actual results to the theoretical best can provide an indication of how much image quality can be improved through optimisation.
 
+### What pixel size should I use on my microscope to capture images?
+
+Ideally, the pixel size should be at least half the diffraction limit distance, due to the [Nyquist-Shannon Sampling Theorem](https://en.wikipedia.org/wiki/Nyquist%E2%80%93Shannon_sampling_theorem). This is sufficient for 'Two Image' analysis. If using 'Single Image' analysis, the plugin internally splits each image into four-subimages of equal dimensions. Therefore, in this case, the pixel size needs to be halved again.
+
+Example:
+
+Excitation wavelength = 488 nm
+
+Objective NA = 0.7
+
+d = λ / (2NA) = 349 nm
+
+Two Image Analysis requirement = 349 / 2 = 174 nm
+
+Single Image Analysis requirement = 349 / 4 nm = 87 nm
+
 ### How can I change the lookup table (LUT) for the colormaps?
 
 Colormaps are just grayscale images, so the LUT can be changed according to your preference in the usual way in ImageJ. To select a different LUT, go to:
 
 > Image > Lookup Tables > (Name of LUT)
+
+To invert the LUT, go to:
+
+> Image > Lookup Tables > Invert LUT
