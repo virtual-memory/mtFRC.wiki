@@ -134,7 +134,7 @@ d = λ / (2NA) = 349 nm
 
 Two Image Analysis requirement = 349 / 2 = 174 nm
 
-Single Image Analysis requirement = 349 / 4 nm = 87 nm
+Single Image Analysis requirement = 349 / 4 = 87 nm
 
 ### How can I change the lookup table (LUT) for the colormaps?
 
