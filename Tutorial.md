@@ -60,7 +60,7 @@ Selecting this menu item should show the 'Run mtFRC' dialog box.
 
 The plugin provides the following options:
 
-- Analysis Type
+**- Analysis Type**
 
 FRC requires two independent images of the object. It is possible to obtain these images by simply splitting a single oversampled image into sub-images. The plugin does this automatically when 'Single Image' is selected here. See the FAQ below for sampling requirements.
 
@@ -70,23 +70,23 @@ Alternatively, two separate image stacks can be used for 'Two Image' analysis. T
 
 Select the two stacks to be used, then run mtFRC with the 'Two Image' option.
 
-- Analysis Area
+**- Analysis Area**
 
 The default setting is to use ROIs. However, if you wish to run analysis on the entire image for every image in the stack, select 'Whole Image'. This can be useful, for example, to quickly generate colormaps without needing to first segment images.
 
-- Pixel Size
+**- Pixel Size**
 
 Here, Pixel Size has been automatically detected from the image metadata and does not need to be set. If it is not detected, it can be set manually.
 
-- Z Step Size
+**- Z Step Size**
 
 The Step Size for the dataset is 10 μm, so enter '10' in the Step Size box. Z-values are shown in the results table and plot, but otherwise do not affect mtFRC values.
 
-- Tile Size
+**- Tile Size**
 
 The default of 64 is recommended. If using Single Image analysis, note that the tile size here is specified relative to sub-images: this means that the tile size relative to the original image will be twice these dimensions (e.g., a tile size of 64x64 on a sub-image will be 128x128 on the original image).
 
-- Outputs:
+**- Outputs**
 
 The plugin can provide 3 different types of output:
 
