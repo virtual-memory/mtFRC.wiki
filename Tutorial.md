@@ -62,7 +62,7 @@ The plugin provides the following options:
 
 **- Analysis Type**
 
-FRC requires two independent images of the object. It is possible to obtain these images by simply splitting a single oversampled image into sub-images. The plugin does this automatically when 'Single Image' is selected here. See the FAQ below for sampling requirements.
+FRC requires two independent images of the object. It is possible to obtain these images by splitting a single oversampled image into sub-images. The plugin does this automatically when 'Single Image' is selected here. See the FAQ below for sampling requirements. Note that if the input image dimensions are odd, the last row/column of pixels will be dropped to allow the image to be split evenly.
 
 Alternatively, two separate image stacks can be used for 'Two Image' analysis. This reduces the sampling requirement. To use this option, the two stacks must be two channels of a hyperstack. If the stacks are not already in this format, load them into ImageJ, then select:
 
