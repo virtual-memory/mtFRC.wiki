@@ -102,7 +102,7 @@ Colormaps are normalised across a set range of values, which can be changed in t
 
 When ready, select 'Ok'. The progress bar in the main ImageJ window is updated. Once processing is finished, the outputs are displayed.
 
-<img width="779" alt="tutorial_img_4_sm" src="https://github.com/virtual-memory/mtFRC/assets/137311605/60adda9e-e57f-461c-8a22-ad7ed78ea376">
+<img width="779" alt="tutorial_img_4_inverted_sm" src="https://github.com/virtual-memory/mtFRC/assets/137311605/826c8a70-d723-4312-b406-d0e80c01b38c">
 
 When interpreting results, note the '% unresolved' column in the table. If many tiles are unresolved (e.g., > 5%), the result is unlikely to be useful.
 
