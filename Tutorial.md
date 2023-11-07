@@ -122,7 +122,7 @@ Comparing actual results to the theoretical best can provide an indication of ho
 
 ### What pixel size should I use on my microscope to capture images?
 
-Ideally, the pixel size should be at least half the diffraction limit distance, due to the [Nyquist-Shannon Sampling Theorem](https://en.wikipedia.org/wiki/Nyquist%E2%80%93Shannon_sampling_theorem). This is sufficient for 'Two Image' analysis. If using 'Single Image' analysis, the plugin internally splits each image into four sub-images of equal dimensions, effectively having the resolution. Therefore, in this case, the pixel size needs to be halved again.
+Ideally, the pixel size should be at least half the diffraction limit distance, due to the [Nyquist-Shannon Sampling Theorem](https://en.wikipedia.org/wiki/Nyquist%E2%80%93Shannon_sampling_theorem). This is sufficient for 'Two Image' analysis. If using 'Single Image' analysis, the plugin internally splits each image into four sub-images of equal dimensions, effectively halving the resolution. Therefore, in this case, the pixel size needs to be halved again.
 
 Example:
 
